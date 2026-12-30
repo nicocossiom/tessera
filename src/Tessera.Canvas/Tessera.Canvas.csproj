@@ -1,0 +1,9 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <IsPackable>true</IsPackable>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../../src/Tessera.Core/Tessera.Core.csproj" />
+    <PackageReference Include="Avalonia" Version="12.1.6" />
+  </ItemGroup>
+</Project>

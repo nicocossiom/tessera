@@ -1,0 +1,9 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <IsPackable>true</IsPackable>
+  </PropertyGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="*.tsv" />
+    <None Update="*-LICENSE.txt" CopyToOutputDirectory="PreserveNewest" Pack="true" PackagePath="licenses" />
+  </ItemGroup>
+</Project>

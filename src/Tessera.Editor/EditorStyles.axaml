@@ -1,0 +1,20 @@
+<Styles xmlns="https://github.com/avaloniaui">
+    <StyleInclude Source="avares://Avalonia.Controls.ColorPicker/Themes/Fluent/Fluent.xaml" />
+    <Style Selector="Button.tool">
+      <Setter Property="Background" Value="Transparent" />
+      <Setter Property="BorderBrush" Value="Transparent" />
+    </Style>
+    <Style Selector="Button.tool.format-active /template/ ContentPresenter">
+      <Setter Property="Background" Value="#426D87ED" />
+      <Setter Property="BorderBrush" Value="#916D87ED" />
+    </Style>
+    <Style Selector="Button.tool:disabled /template/ ContentPresenter">
+      <Setter Property="Background" Value="Transparent" />
+      <Setter Property="BorderBrush" Value="Transparent" />
+      <Setter Property="Opacity" Value="0.35" />
+    </Style>
+    <Style Selector="Button.primary">
+      <Setter Property="Background" Value="#4356BF" />
+      <Setter Property="Foreground" Value="White" />
+    </Style>
+</Styles>

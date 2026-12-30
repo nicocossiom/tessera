@@ -1,0 +1,9 @@
+<Solution>
+  <Project Path="src/Tessera.Core/Tessera.Core.csproj" />
+  <Project Path="src/Tessera.Symbols/Tessera.Symbols.csproj" />
+  <Project Path="src/Tessera.Canvas/Tessera.Canvas.csproj" />
+  <Project Path="src/Tessera.Exchange/Tessera.Exchange.csproj" />
+  <Project Path="src/Tessera.Editor/Tessera.Editor.csproj" />
+  <Project Path="src/Tessera.App/Tessera.App.csproj" />
+  <Project Path="tests/Tessera.Checks/Tessera.Checks.csproj" />
+</Solution>

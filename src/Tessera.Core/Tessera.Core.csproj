@@ -1,0 +1,11 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <IsPackable>true</IsPackable>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../../src/Tessera.Symbols/Tessera.Symbols.csproj" />
+    <PackageReference Include="Avalonia" Version="12.1.6" />
+    <InternalsVisibleTo Include="Tessera.Canvas" />
+    <InternalsVisibleTo Include="Tessera.Exchange" />
+  </ItemGroup>
+</Project>

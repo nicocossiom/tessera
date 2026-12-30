@@ -1,0 +1,155 @@
+Simple Icons 11.15.0 · https://simpleicons.org/
+Brand names and marks belong to their respective owners.
+
+# CC0 1.0 Universal
+
+## Statement of Purpose
+
+The laws of most jurisdictions throughout the world automatically confer exclusive Copyright and Related Rights (defined below) upon the creator and subsequent owner(s) (each and all, an “owner”) of an original work of authorship and/or a database (each, a “Work”).
+
+Certain owners wish to permanently relinquish those rights to a Work for the purpose of contributing to a commons of creative, cultural and scientific works (“Commons”) that the public can reliably and without fear of later claims of infringement build upon, modify, incorporate in other works, reuse and redistribute as freely as possible in any form whatsoever and for any purposes, including without limitation commercial purposes. These owners may contribute to the Commons to promote the ideal of a free culture and the further production of creative, cultural and scientific works, or to gain reputation or greater distribution for their Work in part through the use and efforts of others.
+
+For these and/or other purposes and motivations, and without any expectation of additional consideration or compensation, the person associating CC0 with a Work (the “Affirmer”), to the extent that he or she is an owner of Copyright and Related Rights in the Work, voluntarily elects to apply CC0 to the Work and publicly distribute the Work under its terms, with knowledge of his or her Copyright and Related Rights in the Work and the meaning and intended legal effect of CC0 on those rights.
+
+1. Copyright and Related Rights. A Work made available under CC0 may be protected by copyright and related or neighboring rights (“Copyright and Related Rights”). Copyright and Related Rights include, but are not limited to, the following:
+    1. the right to reproduce, adapt, distribute, perform, display, communicate, and translate a Work;
+    2. moral rights retained by the original author(s) and/or performer(s);
+    3. publicity and privacy rights pertaining to a person’s image or likeness depicted in a Work;
+    4. rights protecting against unfair competition in regards to a Work, subject to the limitations in paragraph 4(i), below;
+    5. rights protecting the extraction, dissemination, use and reuse of data in a Work;
+    6. database rights (such as those arising under Directive 96/9/EC of the European Parliament and of the Council of 11 March 1996 on the legal protection of databases, and under any national implementation thereof, including any amended or successor version of such directive); and
+    7. other similar, equivalent or corresponding rights throughout the world based on applicable law or treaty, and any national implementations thereof.
+
+2. Waiver. To the greatest extent permitted by, but not in contravention of, applicable law, Affirmer hereby overtly, fully, permanently, irrevocably and unconditionally waives, abandons, and surrenders all of Affirmer’s Copyright and Related Rights and associated claims and causes of action, whether now known or unknown (including existing as well as future claims and causes of action), in the Work (i) in all territories worldwide, (ii) for the maximum duration provided by applicable law or treaty (including future time extensions), (iii) in any current or future medium and for any number of copies, and (iv) for any purpose whatsoever, including without limitation commercial, advertising or promotional purposes (the “Waiver”). Affirmer makes the Waiver for the benefit of each member of the public at large and to the detriment of Affirmer’s heirs and successors, fully intending that such Waiver shall not be subject to revocation, rescission, cancellation, termination, or any other legal or equitable action to disrupt the quiet enjoyment of the Work by the public as contemplated by Affirmer’s express Statement of Purpose.
+
+3. Public License Fallback. Should any part of the Waiver for any reason be judged legally invalid or ineffective under applicable law, then the Waiver shall be preserved to the maximum extent permitted taking into account Affirmer’s express Statement of Purpose. In addition, to the extent the Waiver is so judged Affirmer hereby grants to each affected person a royalty-free, non transferable, non sublicensable, non exclusive, irrevocable and unconditional license to exercise Affirmer’s Copyright and Related Rights in the Work (i) in all territories worldwide, (ii) for the maximum duration provided by applicable law or treaty (including future time extensions), (iii) in any current or future medium and for any number of copies, and (iv) for any purpose whatsoever, including without limitation commercial, advertising or promotional purposes (the “License”). The License shall be deemed effective as of the date CC0 was applied by Affirmer to the Work. Should any part of the License for any reason be judged legally invalid or ineffective under applicable law, such partial invalidity or ineffectiveness shall not invalidate the remainder of the License, and in such case Affirmer hereby affirms that he or she will not (i) exercise any of his or her remaining Copyright and Related Rights in the Work or (ii) assert any associated claims and causes of action with respect to the Work, in either case contrary to Affirmer’s express Statement of Purpose.
+
+4. Limitations and Disclaimers.
+    1. No trademark or patent rights held by Affirmer are waived, abandoned, surrendered, licensed or otherwise affected by this document.
+    2. Affirmer offers the Work as-is and makes no representations or warranties of any kind concerning the Work, express, implied, statutory or otherwise, including without limitation warranties of title, merchantability, fitness for a particular purpose, non infringement, or the absence of latent or other defects, accuracy, or the present or absence of errors, whether or not discoverable, all to the greatest extent permissible under applicable law.
+    3. Affirmer disclaims responsibility for clearing rights of other persons that may apply to the Work or any use thereof, including without limitation any person’s Copyright and Related Rights in the Work. Further, Affirmer disclaims responsibility for obtaining any necessary consents, permissions or other rights required for any use of the Work.
+    4. Affirmer understands and acknowledges that Creative Commons is not a party to this document and has no duty or obligation with respect to this CC0 or use of the Work.
+
+For more information, please see https://creativecommons.org/publicdomain/zero/1.0/.
+
+
+Amazon AWS — https://commons.wikimedia.org/wiki/File:Amazon_Web_Services_Logo.svg
+PostgreSQL — https://wiki.postgresql.org/wiki/Logo
+MySQL — https://www.mysql.com/about/legal/logos.html
+MariaDB — https://mariadb.com/about-us/logos/
+MongoDB — https://www.mongodb.com/pressroom
+Redis — https://www.redislabs.com/brand-guidelines/
+SQLite — https://github.com/sqlite/sqlite/blob/43e862723ec680542ca6f608f9963c0993dd7324/art/sqlite370.eps
+Apache Cassandra — https://www.apache.org/logos
+Elasticsearch — https://www.elastic.co/brand
+Neo4j — https://neo4j.com/brand/#logo
+InfluxDB — https://influxdata.github.io/branding/logo/downloads/
+Oracle — https://www.oracle.com/opn/index.html
+Microsoft SQL Server — https://de.wikipedia.org/wiki/Datei:Microsoft_SQL_Server_Logo.svg
+Snowflake — https://www.snowflake.com/brand-guidelines/
+Cockroach Labs — https://www.cockroachlabs.com
+Databricks — https://www.databricks.com
+Supabase — https://github.com/supabase/supabase/blob/4031a7549f5d46da7bc79c01d56be4177dc7c114/packages/common/assets/images/supabase-logo-wordmark--light.svg
+Firebase — https://firebase.google.com/brand-guidelines/
+Google Cloud — https://cloud.google.com
+Microsoft Azure — https://github.com/microsoft/vscode-azureresourcegroups/blob/0a06362e82170fd7f8dc2496286825b1a69cc42b/resources/azure.svg
+DigitalOcean — https://www.digitalocean.com/press/
+Cloudflare — https://www.cloudflare.com/logo/
+OpenStack — https://www.openstack.org/brand/openstack-logo/
+VMware — https://myvmware.workspaceair.com
+Docker — https://www.docker.com/company/newsroom/media-resources
+Kubernetes — https://github.com/kubernetes/kubernetes/tree/cac53883f4714452f3084a22e4be20d042a9df33/logo
+Helm — https://helm.sh
+Podman — https://podman.io
+Terraform — https://www.hashicorp.com/brand
+Ansible — https://www.ansible.com/logos
+Grafana — https://grafana.com
+Prometheus — https://prometheus.io
+Kibana — https://www.elastic.co/brand
+Datadog — https://www.datadoghq.com/about/resources
+Jenkins — https://get.jenkins.io/art/
+GitHub — https://github.com/logos
+GitLab — https://about.gitlab.com/press/press-kit/
+Git — https://git-scm.com/downloads/logos
+Bitbucket — https://atlassian.design/resources/logo-library
+Linux — https://www.linuxfoundation.org/the-linux-mark/
+Ubuntu — https://design.ubuntu.com/resources
+Debian — https://www.debian.org/logos
+Red Hat — https://www.redhat.com/en/about/brand/new-brand/details
+Raspberry Pi — https://www.raspberrypi.org/trademark-rules
+Windows — https://commons.wikimedia.org/wiki/File:Windows_logo_-_2021_(Black).svg
+Apple — https://www.apple.com
+Android — https://partnermarketinghub.withgoogle.com/brands/android/visual-identity/visual-identity/logo-lock-ups
+Google — https://partnermarketinghub.withgoogle.com
+Microsoft — https://developer.microsoft.com
+OpenJDK — https://hg.openjdk.java.net/duke/duke/file/ca00f100dafc/vector/Agent.svg#l1
+Python — https://www.python.org/community/logos/
+Rust — https://www.rust-lang.org
+Go — https://blog.golang.org/go-brand
+TypeScript — https://www.typescriptlang.org/branding
+JavaScript — https://github.com/voodootikigod/logo.js/blob/1544bdeed6d618a6cfe4f0650d04ab8d9cfa76d9/js.svg
+.NET — https://github.com/dotnet/brand/blob/defe0408e765b48223a434a0d9a94213edc062f8/logo/dotnet-logo.svg
+React — https://github.com/facebook/create-react-app/blob/282c03f9525fdf8061ffa1ec50dce89296d916bd/test/fixtures/relative-paths/src/logo.svg
+Angular — https://angular.dev/press-kit
+Spring — https://www.spri.ng
+FastAPI — https://github.com/tiangolo/fastapi/blob/6205935323ded4767438ee81623892621b353415/docs/en/docs/img/icon-white.svg
+Django — https://www.djangoproject.com/community/logos/
+NGINX — https://www.nginx.com/press/
+Apache — https://www.apache.org/foundation/press/kit
+Apache Kafka — https://apache.org/logos
+RabbitMQ — https://www.rabbitmq.com
+MQTT — https://mqtt.org
+GraphQL — https://graphql.org/brand
+OpenAPI Initiative — https://www.openapis.org/faq/style-guide
+Swagger — https://swagger.io
+OpenID — https://openid.net/add-openid/logos/
+Keycloak — https://github.com/keycloak/keycloak-misc/blob/dee033f2d6d6b5c3a6ce8eb84e285f7e5626dbf6/logo/icon-black.svg
+Cisco — https://www.cisco.com
+Fortinet — https://www.fortinet.com
+Intel — https://www.intel.com/content/www/us/en/newsroom/resources/press-kits-intel-overview.html
+AMD — https://www.amd.com
+NVIDIA — https://www.nvidia.com/en-us
+OpenAI — https://openai.com
+Jira — https://atlassian.design/resources/logo-library
+Confluence — https://www.atlassian.com/company/news/press-kit
+Figma — https://www.figma.com/using-the-figma-brand/
+Slack — https://slack.com/brand-guidelines
+Markdown — https://github.com/dcurtis/markdown-mark/tree/360a3657fef7f6ad0b303296a95ad52985caa0d3
+Mermaid — https://github.com/mermaid-js/mermaid/blob/f5bd1e08098fa688ef889e73c8b06696e75e62d8/docs/public/mermaid-logo.svg
+Apache Airflow — https://apache.org/logos
+ClickHouse — https://github.com/ClickHouse/ClickHouse/blob/12bd453a43819176d25ecf247033f6cb1af54beb/website/images/logo-clickhouse.svg
+MinIO — https://min.io
+Vault — https://www.hashicorp.com/brand
+Vercel — https://vercel.com/design/brands
+Netlify — https://www.netlify.com/press/
+Amazon — https://www.amazon.com
+Amazon Alexa — https://developer.amazon.com/docs/alexa-voice-service/logo-and-brand.html
+Amazon API Gateway — https://aws.amazon.com/architecture/icons
+Amazon CloudWatch — https://aws.amazon.com/architecture/icons
+Amazon Cognito — https://aws.amazon.com/architecture/icons
+Amazon DocumentDB — https://aws.amazon.com/architecture/icons
+Amazon DynamoDB — https://aws.amazon.com/architecture/icons
+Amazon EC2 — https://aws.amazon.com/architecture/icons
+Amazon ECS — https://aws.amazon.com/architecture/icons
+Amazon EKS — https://aws.amazon.com/architecture/icons
+Amazon ElastiCache — https://aws.amazon.com/architecture/icons
+Amazon Fire TV — https://www.amazon.com/gp/help/customer/display.html?nodeId=201348270
+Amazon Games — https://www.amazongames.com
+Amazon Identity Access Management — https://aws.amazon.com/architecture/icons
+Amazon Lumberyard — https://aws.amazon.com/architecture/icons
+Amazon Luna — https://luna.amazon.com
+Amazon Music — https://music.amazon.com
+Amazon Pay — https://pay.amazon.com
+Amazon Prime — https://www.amazon.com/b?node=17277626011
+Amazon RDS — https://aws.amazon.com/architecture/icons
+Amazon Redshift — https://aws.amazon.com/architecture/icons
+Amazon Route 53 — https://aws.amazon.com/architecture/icons/
+Amazon S3 — https://aws.amazon.com/architecture/icons
+Amazon Simple Email Service — https://aws.amazon.com/architecture/icons
+Amazon SQS — https://aws.amazon.com/architecture/icons
+AWS Amplify — https://aws.amazon.com/architecture/icons
+AWS Elastic Load Balancing — https://aws.amazon.com/architecture/icons
+AWS Fargate — https://aws.amazon.com/architecture/icons
+AWS Lambda — https://aws.amazon.com/architecture/icons
+AWS Organizations — https://aws.amazon.com/architecture/icons
+AWS Secrets Manager — https://aws.amazon.com/architecture/icons

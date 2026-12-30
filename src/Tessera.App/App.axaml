@@ -1,0 +1,40 @@
+<Application xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             x:Class="Tessera.App.App">
+  <Application.Styles>
+    <FluentTheme />
+    <StyleInclude Source="avares://Tessera.Editor/EditorStyles.axaml" />
+    <Style Selector="Button.close:pointerover /template/ ContentPresenter">
+      <Setter Property="Background" Value="#C83845" />
+      <Setter Property="Foreground" Value="White" />
+    </Style>
+    <Style Selector="Window.tessera-dialog Button.dialog-action">
+      <Setter Property="Background" Value="{DynamicResource Panel}" />
+      <Setter Property="Foreground" Value="{DynamicResource Ink}" />
+      <Setter Property="BorderBrush" Value="{DynamicResource Line}" />
+    </Style>
+    <Style Selector="Window.tessera-dialog Button.primary">
+      <Setter Property="Background" Value="{DynamicResource Action}" />
+      <Setter Property="Foreground" Value="{DynamicResource OnAction}" />
+      <Setter Property="BorderBrush" Value="Transparent" />
+    </Style>
+    <Style Selector="Window Button.tool.format-active /template/ ContentPresenter">
+      <Setter Property="Background" Value="{DynamicResource SelectedFill}" />
+      <Setter Property="BorderBrush" Value="{DynamicResource SelectedEdge}" />
+    </Style>
+    <Style Selector="Window TextBox, Window ComboBox">
+      <Setter Property="Background" Value="{DynamicResource CaptionHover}" />
+      <Setter Property="Foreground" Value="{DynamicResource Ink}" />
+      <Setter Property="BorderBrush" Value="{DynamicResource Line}" />
+      <Setter Property="CornerRadius" Value="7" />
+    </Style>
+    <Style Selector="Window TextBox:focus /template/ Border#PART_BorderElement">
+      <Setter Property="Background" Value="{DynamicResource Panel}" />
+      <Setter Property="BorderBrush" Value="{DynamicResource Action}" />
+    </Style>
+    <Style Selector="Window">
+      <Setter Property="FontFamily" Value="fonts:Inter#Inter" />
+      <Setter Property="FontSize" Value="13" />
+    </Style>
+  </Application.Styles>
+</Application>
