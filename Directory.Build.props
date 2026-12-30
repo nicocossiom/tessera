@@ -4,6 +4,10 @@
     <ImplicitUsings>enable</ImplicitUsings>
     <Nullable>enable</Nullable>
     <IsPackable>false</IsPackable>
+    <RepositoryUrl>https://github.com/nicocossiom/tessera</RepositoryUrl>
+    <RepositoryType>git</RepositoryType>
+    <Authors>Tessera contributors</Authors>
+    <Description>$(MSBuildProjectName) - JSON Canvas diagrams and editing for .NET and Avalonia.</Description>
     <PackageLicenseExpression>MIT</PackageLicenseExpression>
     <PackageReadmeFile>README.md</PackageReadmeFile>
   </PropertyGroup>

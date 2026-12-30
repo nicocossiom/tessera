@@ -1,0 +1,143 @@
+name: Build and release
+on:
+  pull_request:
+    branches: [develop, main]
+  push:
+    branches: [develop, main]
+
+permissions:
+  contents: read
+
+env:
+  VERSION: 1.0.${{ github.run_number }}
+  DOTNET_NOLOGO: true
+
+jobs:
+  test:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - uses: actions/setup-dotnet@v5
+        with:
+          dotnet-version: 10.0.x
+      - run: dotnet build Tessera.slnx -c Release -p:Version=$VERSION
+      - run: dotnet run --project tests/Tessera.Checks -c Release --no-build
+      - run: dotnet run --project tests/Tessera.Checks -c Release --no-build -- --desktop
+      - run: dotnet pack Tessera.slnx -c Release --no-build -p:Version=$VERSION -o bin/packages
+      - name: Compile a consumer using only Tessera.Editor
+        run: |
+          dotnet new classlib -n Consumer -o bin/consumer --no-restore
+          dotnet add bin/consumer package Tessera.Editor --version "$VERSION" --no-restore
+          echo 'public class Consumer { public Tessera.Editor.BoardWindow Create() => new(new Tessera.Editor.BoardFiles()); }' > bin/consumer/Class1.cs
+          dotnet restore bin/consumer --source "$PWD/bin/packages" --source https://api.nuget.org/v3/index.json
+          dotnet build bin/consumer --no-restore
+      - uses: actions/upload-artifact@v6
+        with:
+          name: libraries
+          path: bin/packages/*.nupkg
+          if-no-files-found: error
+
+  desktop:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {rid: win-x64, runner: windows-latest}
+          - {rid: win-arm64, runner: windows-11-arm}
+          - {rid: linux-x64, runner: ubuntu-24.04}
+          - {rid: linux-arm64, runner: ubuntu-24.04-arm}
+          - {rid: osx-x64, runner: macos-26-intel}
+          - {rid: osx-arm64, runner: macos-latest}
+    runs-on: ${{ matrix.runner }}
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - uses: actions/setup-dotnet@v5
+        with:
+          dotnet-version: 10.0.x
+      - name: Install Linux packaging tools
+        if: runner.os == 'Linux'
+        run: sudo apt-get update -qq && sudo apt-get install -y squashfs-tools xvfb xauth
+      - name: Package native app and validate update feed
+        shell: pwsh
+        run: ./tools/package.ps1 -Version $env:VERSION -Rid ${{ matrix.rid }}
+      - name: Smoke test Linux startup
+        if: runner.os == 'Linux'
+        run: xvfb-run -a bash -c 'timeout 8s "bin/publish/${{ matrix.rid }}/$VERSION/Tessera"; test "$?" = 124'
+      - uses: actions/upload-artifact@v6
+        with:
+          name: desktop-${{ matrix.rid }}
+          path: bin/release/${{ matrix.rid }}/${{ env.VERSION }}/*
+          if-no-files-found: error
+
+  web:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - uses: actions/setup-dotnet@v5
+        with:
+          dotnet-version: 10.0.x
+      - run: dotnet workload install wasm-tools
+      - run: dotnet publish src/Tessera.Web -c Release -o bin/web
+      - name: Check WebAssembly startup in Chromium
+        run: |
+          npm install --prefix "$RUNNER_TEMP/smoke" playwright@1.56.1
+          "$RUNNER_TEMP/smoke/node_modules/.bin/playwright" install --with-deps chromium
+          python3 -m http.server 8765 --bind 127.0.0.1 --directory bin/web/wwwroot &
+          trap 'kill $!' EXIT
+          NODE_PATH="$RUNNER_TEMP/smoke/node_modules" node tools/check-web.cjs
+      - name: Bundle static web app
+        run: |
+          cd bin/web/wwwroot
+          test -s index.html && test -s _framework/dotnet.js
+          zip -qr "../../Tessera-$VERSION-web.zip" .
+      - uses: actions/upload-artifact@v6
+        with:
+          name: web
+          path: bin/*-web.zip
+          if-no-files-found: error
+
+  checks:
+    name: Tessera checks
+    needs: [test, desktop, web]
+    if: always()
+    runs-on: ubuntu-24.04
+    steps:
+      - run: test "${{ needs.test.result }}" = success && test "${{ needs.desktop.result }}" = success && test "${{ needs.web.result }}" = success
+
+  release:
+    needs: checks
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main' && github.repository == 'nicocossiom/tessera'
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: write
+      packages: write
+      pull-requests: read
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - name: Require a merged pull request targeting main
+        run: |
+          gh api "repos/$GITHUB_REPOSITORY/commits/$GITHUB_SHA/pulls" |
+            jq -e --arg sha "$GITHUB_SHA" 'any(.[]; .base.ref == "main" and .merged_at != null and .merge_commit_sha == $sha)'
+      - uses: actions/download-artifact@v7
+        with:
+          path: dist
+      - uses: actions/setup-dotnet@v5
+        with:
+          dotnet-version: 10.0.x
+      - name: Publish reusable libraries and GitHub release
+        run: |
+          set -euo pipefail
+          for package in Symbols Core Canvas Exchange Editor; do
+            dotnet nuget push "dist/libraries/Tessera.$package.$VERSION.nupkg" --api-key "$GH_TOKEN" --source "https://nuget.pkg.github.com/$GITHUB_REPOSITORY_OWNER/index.json" --skip-duplicate
+          done
+          gh release create "v$VERSION" dist/*/* --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --generate-notes --title "Tessera $VERSION"

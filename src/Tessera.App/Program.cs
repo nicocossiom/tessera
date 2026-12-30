@@ -7,8 +7,11 @@ namespace Tessera.App;
 public sealed partial class App : Application
 {
     [STAThread]
-    public static void Main(string[] args) =>
+    public static void Main(string[] args)
+    {
+        Velopack.VelopackApp.Build().Run();
         AppBuilder.Configure<App>().UsePlatformDetect().WithInterFont().StartWithClassicDesktopLifetime(args);
+    }
 
     public override void Initialize() => AvaloniaXamlLoader.Load(this);
 
@@ -18,6 +21,7 @@ public sealed partial class App : Application
         {
             var home = new HomeWindow();
             desktop.MainWindow = home;
+            home.Opened += (_, _) => home.CheckForUpdates(desktop);
             desktop.ShutdownRequested += (_, e) =>
             {
                 if (e.Cancel || !desktop.Windows.OfType<Tessera.Editor.BoardWindow>().Any()) return;

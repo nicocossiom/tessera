@@ -26,7 +26,11 @@ Pass `-- path/to/example.canvas` to the app to open a file at startup. Use the d
 
 Core uses Avalonia geometry and color types. Document parsing and serialization work without a running application. Rendering bitmaps requires an initialized Avalonia platform. Legacy JSON extension keys and clipboard formats are retained for existing diagrams.
 
-## Reference a package
+## Reference a released package
+
+Download the five library packages from the same [Tessera release](https://github.com/nicocossiom/tessera/releases) into a local NuGet source. Exclude the Velopack full update packages. Alternatively use the GitHub Packages feed at `https://nuget.pkg.github.com/nicocossiom/index.json` with a credential authorized to read packages. Reference only `Tessera.Editor` to pull the matching dependencies. The consuming app owns its lifetime and updates. See [release builds](https://github.com/nicocossiom/tessera/blob/develop/docs/releases.md).
+
+## Reference a local package
 
 After packing, add the output directory as a local NuGet source from your consuming project. Replace the example path with the absolute path on your machine.
 
